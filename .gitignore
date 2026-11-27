@@ -1,0 +1,20 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Mac system files
+.DS_Store
+
+# Temporary files
+*.log
